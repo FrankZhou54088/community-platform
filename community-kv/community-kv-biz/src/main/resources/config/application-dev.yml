@@ -1,0 +1,15 @@
+spring:
+  cassandra:
+    keyspace-name: community
+    contact-points: localhost
+    port: 9042
+#    schema-action: none
+
+rocketmq:
+  name-server: ${ROCKETMQ_NAME_SERVER:127.0.0.1:9876} # name server 地址
+  consumer:
+    group: community_group
+    pull-batch-size: 5 # 每次拉取的最大消息数
+
+
+

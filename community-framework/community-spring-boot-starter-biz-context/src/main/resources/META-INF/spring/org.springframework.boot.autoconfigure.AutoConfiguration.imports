@@ -1,0 +1,2 @@
+com.portfolio.framework.biz.context.config.ContextAutoConfiguration
+com.portfolio.framework.biz.context.config.FeignContextAutoConfiguration

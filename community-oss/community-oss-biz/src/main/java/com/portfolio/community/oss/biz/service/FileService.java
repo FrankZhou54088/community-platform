@@ -1,0 +1,20 @@
+package com.portfolio.community.oss.biz.service;
+
+import com.portfolio.framework.common.response.Response;
+import org.springframework.web.multipart.MultipartFile;
+
+/**
+ * @date: 2024/4/11 17:12
+ * @version: v1.0.0
+ * @description: TODO
+ **/
+public interface FileService {
+
+    /**
+     * 上传文件
+     *
+     * @param file
+     * @return
+     */
+    Response<?> uploadFile(MultipartFile file);
+}
